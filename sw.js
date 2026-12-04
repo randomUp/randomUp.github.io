@@ -1,25 +1,15 @@
 var CACHE_VERSION = "1.0";
-var CACHE_NAME = "randomArt-v" + CACHE_VERSION;
+var CACHE_NAME = "AGI会员数据库" + CACHE_VERSION;
 var PRECACHE_URLS = [
   "./",
   "./index.html",
-  "./css/style.css",
-  "./js/script.js",
-  "./data/content.json",
+  "./css/styles.css",
+  "./js/scripts.js",
+  "./data/data.json",
+  "./data/i18n.json",
   "./manifest.json",
   "./img/icon-192.png",
   "./img/icon-512.png",
-  "./p5/sketch1.js",
-  "./p5/sketch2.js",
-  "./p5/sketch3.js",
-  "https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css",
-  "https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/theme/duotone-light.min.css",
-  "https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/theme/dracula.min.css",
-  "https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js",
-  "https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/javascript/javascript.min.js",
-  "https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js",
-  "https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js",
-  "https://cdn.jsdelivr.net/npm/three@0.186.0/build/three.module.js"
 ];
 var NETWORK_FIRST_PATHS = [];
 function isNetworkFirst(url) {
