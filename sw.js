@@ -8,8 +8,8 @@ var PRECACHE_URLS = [
   "./data/data.json",
   "./data/i18n.json",
   "./manifest.json",
-  "./img/icon-192.png",
-  "./img/icon-512.png",
+  "./img/icon-192.svg",
+  "./img/icon-512.svg",
 ];
 var NETWORK_FIRST_PATHS = [];
 function isNetworkFirst(url) {
