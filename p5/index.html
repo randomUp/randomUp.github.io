@@ -16,7 +16,7 @@
       content="#1e1e1e" 
       media="(prefers-color-scheme: dark)"
       />
-    <link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png" />
     <meta 
       name="description" 
       content="而且创意（深圳）提供艺术与科技定制化内容构建AI智能创意运维、通过跨界行销、艺术策展、创意三个维度提升品牌价值" 
@@ -48,8 +48,8 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/javascript/javascript.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
-    <link rel="stylesheet" href="css/style.css" />
-    <link rel="manifest" href="manifest.json" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="manifest" href="/manifest.json" />
   </head>
   <body>
     <button
@@ -237,12 +237,12 @@
     >
       <div class="modal" id="modalBox"></div>
     </div>
-    <script src="js/script.js"></script>
+    <script src="/js/script.js"></script>
     <script>
       if ("serviceWorker" in navigator) {
         window.addEventListener("load", function () {
           navigator.serviceWorker
-            .register("./sw.js")
+            .register("/sw.js")
             .catch(function (e) {
               console.warn("[SW] 注册失败：", e);
             });
